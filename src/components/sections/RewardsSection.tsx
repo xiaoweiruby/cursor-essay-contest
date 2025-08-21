@@ -15,7 +15,7 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
     {
       rank: '特别奖',
       icon: Crown,
-      prize: '总价值约11,200元',
+      prize: '总价值约6,000元',
       winners: '1名',
       color: 'from-blue-500 to-blue-700',
       bgColor: 'bg-gradient-to-br from-blue-500/20 to-blue-700/20',
@@ -24,18 +24,16 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
       dotColor: 'bg-blue-500',
       description: '最具创新性和影响力的作品',
       benefits: [
-        '💰 奖金：1,500元',
-        '☁️ 阿里云代金券：4,000元',
+        '💰 奖品：价值2500元的精美实物奖品',
         '👨‍🏫 阿里云数据库架构师指导：5小时（价值约1,500元）',
         '🎁 周边礼品：Cursor社区大礼包(150元) + 阿里云周边(50元)',
-        '🎤 云栖大会分享机会（9月中旬，杭州）',
-        '✈️ 2天1夜差旅费用报销'
+        '🎤 阿里云技术盛会直通名额及差旅费用报销'
       ]
     },
     {
       rank: '一等奖',
       icon: Trophy,
-      prize: '总价值约6,200元',
+      prize: '总价值约3,700元',
       winners: '2名',
       color: 'from-cyan-400 to-cyan-600',
       bgColor: 'bg-gradient-to-br from-cyan-400/20 to-cyan-600/20',
@@ -44,8 +42,7 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
       dotColor: 'bg-cyan-400',
       description: '技术深度和实用性并重的优秀作品',
       benefits: [
-        '💰 奖金：1,500元',
-        '☁️ 阿里云代金券：3,000元',
+        '💰 奖品：价值2,000元的精美实物奖品',
         '👨‍🏫 阿里云数据库架构师指导：5小时（价值约1,500元）',
         '🎁 周边礼品：Cursor社区大礼包(150元) + 阿里云周边(50元)'
       ]
@@ -53,7 +50,7 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
     {
       rank: '二等奖',
       icon: Medal,
-      prize: '总价值约4,900元',
+      prize: '总价值约3,200元',
       winners: '3名',
       color: 'from-green-400 to-green-600',
       bgColor: 'bg-gradient-to-br from-green-400/20 to-green-600/20',
@@ -62,8 +59,7 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
       dotColor: 'bg-green-400',
       description: '具有良好创意和执行力的作品',
       benefits: [
-        '💰 奖金：1,200元',
-        '☁️ 阿里云代金券：2,000元',
+        '💰 奖品：价值1,500元的精美实物奖品',
         '👨‍🏫 阿里云数据库架构师指导：5小时（价值约1,500元）',
         '🎁 周边礼品：Cursor社区大礼包(150元) + 阿里云周边(50元)'
       ]
@@ -71,7 +67,7 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
     {
       rank: '入围奖',
       icon: Star,
-      prize: '总价值约3,150元',
+      prize: '总价值约2,700元',
       winners: '4名',
       color: 'from-orange-400 to-orange-600',
       bgColor: 'bg-gradient-to-br from-orange-400/20 to-orange-600/20',
@@ -80,8 +76,7 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
       dotColor: 'bg-orange-400',
       description: '表现突出的优质作品',
       benefits: [
-        '💰 奖金：450元',
-        '☁️ 阿里云代金券：1,000元',
+        '💰 奖品：价值1000元的精美实物奖品',
         '👨‍🏫 阿里云数据库架构师指导：5小时（价值约1,500元）',
         '🎁 周边礼品：Cursor社区大礼包(150元) + 阿里云周边(50元)'
       ]
@@ -241,6 +236,37 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
               <div className="text-white font-medium text-center">
                 <div className="text-base">阿3</div>
                 <div className="text-sm text-gray-400 mt-1">阿里云专家</div>
+              </div>
+            </div>
+            
+            {/* 第三排 - 新增的3位评委 */}
+            <div className="flex flex-col items-center group">
+              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform duration-300">
+                <span className="text-white font-bold text-xl">刘</span>
+              </div>
+              <div className="text-white font-medium text-center">
+                <div className="text-base">刘华阳</div>
+                <div className="text-sm text-gray-400 mt-1">天财商龙数据库部负责人</div>
+              </div>
+            </div>
+            
+            <div className="flex flex-col items-center group">
+              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-purple-500 to-purple-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform duration-300">
+                <span className="text-white font-bold text-xl">张</span>
+              </div>
+              <div className="text-white font-medium text-center">
+                <div className="text-base">张文升</div>
+                <div className="text-sm text-gray-400 mt-1">PG中文社区主席</div>
+              </div>
+            </div>
+            
+            <div className="flex flex-col items-center group">
+              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-green-500 to-green-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform duration-300">
+                <span className="text-white font-bold text-xl">梁</span>
+              </div>
+              <div className="text-white font-medium text-center">
+                <div className="text-base">梁敬彬</div>
+                <div className="text-sm text-gray-400 mt-1">国内一线知名数据库专家</div>
               </div>
             </div>
           </div>
