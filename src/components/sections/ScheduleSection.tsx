@@ -25,7 +25,7 @@ const ScheduleSection: React.FC<ScheduleSectionProps> = ({ className }) => {
     },
     {
       id: 2,
-      date: '即日起 - 2025年9月20日',
+      date: '即日起 - 9月26日',
       title: '作品征集',
       description: '参赛者准备和提交征文作品',
       icon: Calendar,
@@ -36,7 +36,7 @@ const ScheduleSection: React.FC<ScheduleSectionProps> = ({ className }) => {
     },
     {
       id: 3,
-      date: '2025年9月20日 23:59',
+      date: '9月26日23:59',
       title: '提交截止',
       description: '作品提交通道关闭，不再接受新的投稿',
       icon: Clock,
@@ -47,7 +47,7 @@ const ScheduleSection: React.FC<ScheduleSectionProps> = ({ className }) => {
     },
     {
       id: 4,
-      date: '2025年9月20日 - 23日',
+      date: '2025年9月27日 - 10月10日',
       title: '专业评审',
       description: '评审团对所有作品进行专业评选',
       icon: Users,
@@ -58,7 +58,7 @@ const ScheduleSection: React.FC<ScheduleSectionProps> = ({ className }) => {
     },
     {
       id: 5,
-      date: '2025年9月24日',
+      date: '2025年10月13日',
       title: '结果公布',
       description: '获奖名单公示，奖励发放',
       icon: Trophy,
@@ -76,17 +76,17 @@ const ScheduleSection: React.FC<ScheduleSectionProps> = ({ className }) => {
       description: '征文大赛正式开始'
     },
     {
-      date: '9月20日',
+      date: '9月26日',
       event: '报名截止',
       description: '最后报名日期'
     },
     {
-      date: '9月20日 23:59',
+      date: '9月26日23:59',
       event: '提交截止',
       description: '作品提交最后期限'
     },
     {
-      date: '9月24日',
+      date: '10月13日',
       event: '结果公布',
       description: '获奖名单正式发布'
     }
@@ -201,13 +201,13 @@ const ScheduleSection: React.FC<ScheduleSectionProps> = ({ className }) => {
                   {/* 内容卡片 */}
                   <div className="bg-white/5 backdrop-blur-sm border-2 border-white rounded-2xl p-6 hover:bg-white/10 hover:border-white transition-all duration-300 h-[240px] flex flex-col justify-center">
                     <div className="text-center lg:text-center w-full">
-                      <div className={`text-sm font-semibold ${item.color} mb-2`}>
+                      <div className={`text-xs font-semibold ${item.color} mb-2`}>
                         {item.date}
                       </div>
                       <h3 className="text-lg font-bold text-white mb-3">
                         {item.title}
                       </h3>
-                      <p className="text-gray-300 text-sm leading-relaxed mb-4">
+                      <p className="text-gray-300 text-xs leading-relaxed mb-4">
                         {item.description}
                       </p>
                       

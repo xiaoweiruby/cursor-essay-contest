@@ -49,9 +49,8 @@ const RulesSection: React.FC<RulesSectionProps> = ({ className }) => {
       bgColor: 'bg-orange-400/20',
       borderColor: 'border-orange-400/50',
       items: [
-        '通过官网提交系统上传作品',
-        '文件格式：Markdown (.md) 或 PDF',
-        '文件大小不超过10MB',
+        '通过官方二维码系统上传作品',
+        '提交对应的参赛文章链接',
         '提交截止时间：2024年2月20日 23:59',
         '每人/团队最多提交3篇作品'
       ]
@@ -215,7 +214,7 @@ const RulesSection: React.FC<RulesSectionProps> = ({ className }) => {
                       >
                         <div className={`w-2 h-2 rounded-full ${rule.bgColor} mt-2 mr-3 flex-shrink-0`} />
                         <p className="text-gray-300 text-sm leading-relaxed">
-                          {item === '提交截止时间：2024年2月20日 23:59' ? '提交截止时间：2025年9月20日 23:59' : item}
+                          {item === '提交截止时间：2024年2月20日 23:59' ? '提交截止时间：2025年9月26日 23:59' : item}
                         </p>
                       </motion.div>
                     ))}

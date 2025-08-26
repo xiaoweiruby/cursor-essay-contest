@@ -146,7 +146,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ className }) => {
         >
           <div className="flex items-center space-x-2 bg-white/5 backdrop-blur-sm border-2 border-white rounded-full px-4 py-2">
             <PenTool className="w-4 h-4 text-orange-400" />
-            <span className="text-base text-gray-300">征文时间即日起-2025年9月20日 23:59截止</span>
+            <span className="text-base text-gray-300">征文时间即日起-2025年9月26日 23:59截止</span>
             <PenTool className="w-4 h-4 text-orange-400" />
           </div>
         </motion.div>

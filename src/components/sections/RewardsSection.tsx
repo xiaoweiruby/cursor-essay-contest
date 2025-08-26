@@ -137,19 +137,14 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
         >
           <h3 className="text-3xl sm:text-4xl font-bold text-white mb-8 text-center">
             权威
-            <span className="bg-gradient-to-r from-orange-400 via-orange-500 to-orange-600 bg-clip-text text-transparent">
-              评审团队
-            </span>
+            <span className="bg-gradient-to-r from-orange-400 via-orange-500 to-orange-600 bg-clip-text text-transparent">评审专家团</span>
           </h3>
-          <p className="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed mb-12 text-center">
-            汇聚行业顶尖专家和技术大咖，为你的作品提供专业评审。
-            公平公正的评选标准，确保每一份创意都能得到应有的认可。
-          </p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+          <p className="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed mb-12 text-center">汇聚行业的顶尖技术大咖和科技媒体，为你的作品提供专业评审。公平公正的评选标准，确保每一份创意都能得到应有的认可，并被更多人看到。</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {/* 第一排 - 4个人 */}
             <div className="flex flex-col items-center group">
               <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
-                <img src="/T老师.jpg" alt="T老师" className="w-full h-full object-cover" />
+                <img src="/T老师.jpg" alt="T老师" className="w-full h-full object-cover object-top" />
               </div>
               <div className="text-white font-medium text-center">
                 <div className="text-base">Condor</div>
@@ -159,7 +154,7 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
             
             <div className="flex flex-col items-center group">
               <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
-                <img src="/大铭老师.jpg" alt="大铭老师" className="w-full h-full object-cover" />
+                <img src="/大铭老师.jpg" alt="大铭老师" className="w-full h-full object-cover object-top" />
               </div>
               <div className="text-white font-medium text-center">
                 <div className="text-base">大铭老师</div>
@@ -169,10 +164,10 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
             
             <div className="flex flex-col items-center group">
               <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
-                <img src="/6. 卡兹克.png" alt="卡兹克" className="w-full h-full object-cover" />
+                <img src="/向阳乔木.jpg" alt="向阳乔木" className="w-full h-full object-cover" />
               </div>
               <div className="text-white font-medium text-center">
-                <div className="text-base">卡兹克</div>
+                <div className="text-base">向阳乔木</div>
                 <div className="text-sm text-gray-400 mt-1">技术专家</div>
               </div>
             </div>
@@ -183,18 +178,18 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
               </div>
               <div className="text-white font-medium text-center">
                 <div className="text-base">卡尔的AI沃茨</div>
-                <div className="text-sm text-gray-400 mt-1">AI专家</div>
+                <div className="text-sm text-gray-400 mt-1">科技自媒体</div>
               </div>
             </div>
             
             {/* 第二排 - 4个人 */}
             <div className="flex flex-col items-center group">
               <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
-                <img src="/向阳乔木.jpg" alt="向阳乔木" className="w-full h-full object-cover" />
+                <img src="/6. 卡兹克.png" alt="卡兹克" className="w-full h-full object-cover" />
               </div>
               <div className="text-white font-medium text-center">
-                <div className="text-base">向阳乔木</div>
-                <div className="text-sm text-gray-400 mt-1">技术专家</div>
+                <div className="text-base">卡兹克</div>
+                <div className="text-sm text-gray-400 mt-1">科技自媒体</div>
               </div>
             </div>
             
@@ -210,65 +205,37 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
             </div>
             
             <div className="flex flex-col items-center group">
-              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform duration-300">
-                <span className="text-white font-bold text-xl">阿1</span>
+              <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
+                <img src="/周文超.png" alt="周文超" className="w-full h-full object-cover object-top" />
               </div>
               <div className="text-white font-medium text-center">
-                <div className="text-base">阿1</div>
-                <div className="text-sm text-gray-400 mt-1">阿里云专家</div>
+                <div className="text-base">周文超</div>
+                <div className="text-sm text-gray-400 mt-1">阿里云数据库产品事业部总监</div>
               </div>
             </div>
             
             <div className="flex flex-col items-center group">
-              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform duration-300">
-                <span className="text-white font-bold text-xl">阿2</span>
+              <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
+                <img src="/王旭琦.png" alt="王旭琦" className="w-full h-full object-cover object-top" />
               </div>
               <div className="text-white font-medium text-center">
-                <div className="text-base">阿2</div>
-                <div className="text-sm text-gray-400 mt-1">阿里云专家</div>
+                <div className="text-base">王旭琦</div>
+                <div className="text-sm text-gray-400 mt-1">阿里云数据库高级技术专家</div>
               </div>
             </div>
             
             <div className="flex flex-col items-center group">
-              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-orange-600 to-red-600 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform duration-300">
-                <span className="text-white font-bold text-xl">阿3</span>
+              <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
+                <img src="/薛菲.png" alt="薛菲" className="w-full h-full object-cover object-top" />
               </div>
               <div className="text-white font-medium text-center">
-                <div className="text-base">阿3</div>
-                <div className="text-sm text-gray-400 mt-1">阿里云专家</div>
+                <div className="text-base">薛菲</div>
+                <div className="text-sm text-gray-400 mt-1">阿里云数据库资深产品专家</div>
               </div>
             </div>
             
             {/* 第三排 - 新增的3位评委 */}
-            <div className="flex flex-col items-center group">
-              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform duration-300">
-                <span className="text-white font-bold text-xl">刘</span>
-              </div>
-              <div className="text-white font-medium text-center">
-                <div className="text-base">刘华阳</div>
-                <div className="text-sm text-gray-400 mt-1">天财商龙数据库部负责人</div>
-              </div>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-purple-500 to-purple-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform duration-300">
-                <span className="text-white font-bold text-xl">张</span>
-              </div>
-              <div className="text-white font-medium text-center">
-                <div className="text-base">张文升</div>
-                <div className="text-sm text-gray-400 mt-1">PG中文社区主席</div>
-              </div>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-green-500 to-green-700 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform duration-300">
-                <span className="text-white font-bold text-xl">梁</span>
-              </div>
-              <div className="text-white font-medium text-center">
-                <div className="text-base">梁敬彬</div>
-                <div className="text-sm text-gray-400 mt-1">国内一线知名数据库专家</div>
-              </div>
-            </div>
+
           </div>
         </motion.div>
 
@@ -286,8 +253,8 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
             </span>
           </h2>
           <p className="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            总奖金池高达 <span className="text-orange-500 font-bold">5万+</span>，
-            还有丰富的阿里云代金券和专属权益等你来赢取。
+            总价值超过 <span className="text-orange-500 font-bold">5万+</span>，
+            还有丰富的精美实物奖品和专属权益等你来赢取。
           </p>
         </motion.div>
 
