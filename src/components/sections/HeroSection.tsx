@@ -166,7 +166,7 @@ const HeroSection: React.FC<HeroSectionProps> = ({ className }) => {
               className="bg-white/5 backdrop-blur-sm border-2 border-white rounded-2xl p-6 hover:bg-white/10 hover:border-white transition-all duration-300"
             >
               <Trophy className="w-8 h-8 text-orange-500 mx-auto mb-3" />
-              <div className="text-2xl font-bold text-white mb-1">5万+</div>
+              <div className="text-2xl font-bold text-white mb-1">3万+</div>
               <div className="text-sm text-gray-400">总奖金池</div>
             </motion.div>
             <motion.div

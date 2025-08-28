@@ -7,6 +7,9 @@ export default defineConfig({
   build: {
     sourcemap: 'hidden',
   },
+  server: {
+    port: 5175,
+  },
   plugins: [
     react({
       babel: {

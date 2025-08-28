@@ -37,7 +37,7 @@ const RulesSection: React.FC<RulesSectionProps> = ({ className }) => {
         '征文字数：2000-5000字',
         '必须是原创内容，不得抄袭',
         '需要包含实际的代码示例和截图',
-        '主题围绕Cursor使用心得、技巧分享、项目实战等',
+        '主题围绕 Cursor 的 AI 能力开发，基于 Supabase 的实战项目，其他创意等，题材不限',
         '支持中文或英文投稿'
       ]
     },

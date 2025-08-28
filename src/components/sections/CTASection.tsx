@@ -245,39 +245,43 @@ const CTASection: React.FC<CTASectionProps> = ({ className }) => {
           <motion.div variants={itemVariants} className="mb-6">
             <div className="text-center">
               <h3 className="font-medium text-orange-500 mb-4 text-lg">支持社区</h3>
-              <div className="grid grid-cols-3 gap-3 max-w-4xl mx-auto">
-                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-20 flex items-center justify-center">
-                  <img src="/logo/cursor中文圈.png" alt="Cursor 中文圈" className="h-8 w-auto" />
+              <div className="grid grid-cols-2 gap-4 max-w-4xl mx-auto">
+                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/cursor中文圈.png" alt="Cursor 中文圈" className="h-12 w-auto" />
                 </div>
 
-                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-20 flex items-center justify-center">
-                  <img src="/logo/阿里云瑶池.jpg" alt="阿里云瑶池数据库" className="h-6 w-auto" />
+                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/阿里云瑶池.jpg" alt="阿里云瑶池数据库" className="h-10 w-auto" />
                 </div>
-                <div className="text-gray-400 text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-20 flex items-center justify-center">
-                  <img src="/logo/思否.png" alt="思否" className="h-12 w-auto" />
+                <div className="text-gray-400 text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/思否.png" alt="思否" className="h-16 w-auto" />
                 </div>
-                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-20 flex items-center justify-center">
-                  <img src="/logo/一支烟花.png" alt="一支烟花" className="h-12 w-auto" />
-                </div>
-
-                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-20 flex items-center justify-center">
-                  <img src="/logo/数字生命卡兹克社区.png" alt="数字生命卡兹克" className="h-8 w-auto" />
+                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/一支烟花.png" alt="一支烟花" className="h-16 w-auto" />
                 </div>
 
-                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-20 flex items-center justify-center">
-                  <img src="/logo/GO夜读.jpg" alt="GO夜读" className="h-12 w-auto" />
+                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/数字生命卡兹克社区.png" alt="数字生命卡兹克" className="h-12 w-auto" />
+                </div>
+
+                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/GO夜读.jpg" alt="GO夜读" className="h-16 w-auto" />
                 </div>
                 
-                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-20 flex items-center justify-center">
-                  <img src="/logo/杭州A工作坊.png" alt="杭州AI工作坊" className="h-10 w-auto" />
+                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/杭州A工作坊.png" alt="杭州AI工作坊" className="h-14 w-auto" />
                 </div>
                 
-                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-20 flex items-center justify-center">
-                  <img src="/logo/周周黑客松.png" alt="周周黑客松" className="h-10 w-auto" />
+                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/周周黑客松.png" alt="周周黑客松" className="h-14 w-auto" />
                 </div>
                 
-                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-20 flex items-center justify-center">
-                  <img src="/logo/datawhale.png" alt="Datawhale" className="h-6 w-auto" />
+                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/datawhale.png" alt="Datawhale" className="h-8 w-auto" />
+                </div>
+                
+                <div className="text-sm bg-black backdrop-blur-sm border-2 border-white rounded-lg px-4 py-3 h-24 flex items-center justify-center">
+                  <img src="/logo/人人产品经理logo源文件.png" alt="人人都是产品经理" className="h-12 w-auto" />
                 </div>
               </div>
             </div>

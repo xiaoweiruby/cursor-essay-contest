@@ -216,21 +216,20 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
             
             <div className="flex flex-col items-center group">
               <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
-                <img src="/王旭琦.png" alt="王旭琦" className="w-full h-full object-cover object-top" />
-              </div>
-              <div className="text-white font-medium text-center">
-                <div className="text-base">王旭琦</div>
-                <div className="text-sm text-gray-400 mt-1">阿里云数据库高级技术专家</div>
-              </div>
-            </div>
-            
-            <div className="flex flex-col items-center group">
-              <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
                 <img src="/薛菲.png" alt="薛菲" className="w-full h-full object-cover object-top" />
               </div>
               <div className="text-white font-medium text-center">
                 <div className="text-base">薛菲</div>
                 <div className="text-sm text-gray-400 mt-1">阿里云数据库资深产品专家</div>
+              </div>
+            </div>
+            <div className="flex flex-col items-center group">
+              <div className="w-24 h-24 rounded-full overflow-hidden mb-3 group-hover:scale-105 transition-transform duration-300 border-2 border-white">
+                <img src="/王旭琦.png" alt="王旭琦" className="w-full h-full object-cover object-top" />
+              </div>
+              <div className="text-white font-medium text-center">
+                <div className="text-base">王旭琦</div>
+                <div className="text-sm text-gray-400 mt-1">阿里云数据库高级技术专家</div>
               </div>
             </div>
             
@@ -253,7 +252,7 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
             </span>
           </h2>
           <p className="text-lg sm:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            总价值超过 <span className="text-orange-500 font-bold">5万+</span>，
+            总价值超过 <span className="text-orange-500 font-bold">3万+</span>，
             还有丰富的精美实物奖品和专属权益等你来赢取。
           </p>
         </motion.div>
