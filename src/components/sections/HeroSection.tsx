@@ -78,15 +78,17 @@ const HeroSection: React.FC<HeroSectionProps> = ({ className }) => {
             <div className="flex-grow"></div>
             
             {/* 赞助方：Logo在上，文字在下 */}
-            <div className="flex flex-col items-center text-center flex-shrink-0">
-              <img 
-                src="/AnalyticDB logo.jpg" 
-                alt="AnalyticDB Logo" 
-                className="w-24 h-24 object-contain hover:opacity-80 transition-all duration-300 mb-8 -mt-8"
-              />
+            <div className="flex flex-col items-center text-center flex-shrink-0 w-fit">
+              <div className="mb-4 flex items-center justify-center h-32">
+                <img 
+                  src="/logo/阿里云瑶池@2x.png" 
+                  alt="AnalyticDB Logo" 
+                  className="w-32 h-32 object-contain hover:opacity-80 transition-all duration-300"
+                />
+              </div>
               <div className="text-gray-400 text-base leading-tight">
                 <span className="font-bold text-white">赞助方：</span>
-                <span className="font-bold">阿里云数据库 AnalyticDB 产品</span>
+                <span className="font-bold">阿里云瑶池数据库 AnalyticDB</span>
               </div>
             </div>
           </div>

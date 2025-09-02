@@ -18,7 +18,7 @@ const ProcessSection: React.FC<ProcessSectionProps> = ({ className }) => {
       title: '准备作品',
       description: '撰写关于Cursor使用经验、技巧分享或创新应用的文章',
       details: [
-        '文章字数不少于1000字',
+        '征文字数：2000-5000字',
         '可包含代码示例和截图',
         '支持Markdown格式',
         '原创内容，未曾发表'

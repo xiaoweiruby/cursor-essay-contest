@@ -199,8 +199,8 @@ const RewardsSection: React.FC<RewardsSectionProps> = ({ className }) => {
               </div>
               <div className="text-white font-medium text-center">
 
+                <div className="text-base">王兆洋</div>
                 <div className="text-sm text-gray-400 mt-1">硅星人主编</div>
-                <div className="text-sm text-gray-400 mt-1">科技媒体</div>
               </div>
             </div>
             
